@@ -27,7 +27,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
 import { useI18n } from 'vue-i18n'
-import starsImg from '@/assets/Star.png'
+const starsImg = '/logopic.png'
 
 const { t } = useI18n()
 const isScrolled = ref(false)
