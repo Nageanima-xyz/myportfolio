@@ -74,7 +74,6 @@ nav {
 .logo-img {
   width: 38px;
   height: 38px;
-  border-radius: 50%;
   object-fit: cover;
   transition: box-shadow 0.22s, transform 0.22s;
 

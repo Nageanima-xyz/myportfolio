@@ -12,7 +12,9 @@
       "Bash(git commit *)",
       "Bash(Copy-Item \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\src\\\\assets\\\\Star.png\" \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\public\\\\favicon.png\" -Force)",
       "Bash(Copy-Item \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\src\\\\assets\\\\hero.jpg\" \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\public\\\\og.jpg\" -Force)",
-      "Bash(Write-Output \"done\")"
+      "Bash(Write-Output \"done\")",
+      "Bash(Get-ChildItem C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio -Recurse -Name)",
+      "Bash(Select-String \"scss|sass|vite|vue.config\")"
     ]
   }
 }

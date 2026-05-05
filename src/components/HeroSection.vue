@@ -182,8 +182,8 @@ section {
 .hero-img-wrap {
   flex-shrink: 0;
   position: relative;
-  width: 600px;
-  height: 600px;
+  width: clamp(240px, 32vw, 560px);
+  height: clamp(240px, 32vw, 560px);
   opacity: 0; // anime handles reveal
 }
 
@@ -228,8 +228,8 @@ section {
 }
 
 .hero-img {
-  width: 600px;
-  height: 600px;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   border-radius: 300px;
   display: block;
@@ -338,16 +338,27 @@ section {
 }
 
 @include lg {
-  .hero-img-wrap { width: 420px; height: 420px; }
-  .hero-img { width: 420px; height: 420px; }
+  .hero-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  .hero-img-wrap {
+    width: 360px;
+    height: 360px;
+    align-self: center;
+  }
+  .img-ring.r1 { inset: -14px; }
+  .img-ring.r2 { inset: -28px; }
 }
 
 @include md {
-  .hero-row { flex-direction: column; align-items: flex-start; gap: 40px; }
-  .hero-img-wrap { width: 340px; height: 340px; align-self: center; }
-  .hero-img { width: 340px; height: 340px; }
-  .img-ring.r1 { inset: -14px; }
-  .img-ring.r2 { inset: -28px; }
+  .hero-img-wrap {
+    width: 300px;
+    height: 300px;
+  }
+  .img-ring.r1 { inset: -12px; }
+  .img-ring.r2 { inset: -22px; }
 }
 
 @include sm {
@@ -355,7 +366,7 @@ section {
     padding-top: calc(var(--nav-h) + 48px);
     padding-bottom: 80px;
   }
-  .scroll-hint  { display: none; }
+  .scroll-hint { display: none; }
   .hero-img-wrap { display: none; }
   .name { font-size: clamp(48px, 14vw, 80px); }
 }
