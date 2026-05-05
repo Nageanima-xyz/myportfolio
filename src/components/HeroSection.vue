@@ -337,6 +337,19 @@ section {
   100% { left:  100%; }
 }
 
+@include lg {
+  .hero-img-wrap { width: 420px; height: 420px; }
+  .hero-img { width: 420px; height: 420px; }
+}
+
+@include md {
+  .hero-row { flex-direction: column; align-items: flex-start; gap: 40px; }
+  .hero-img-wrap { width: 340px; height: 340px; align-self: center; }
+  .hero-img { width: 340px; height: 340px; }
+  .img-ring.r1 { inset: -14px; }
+  .img-ring.r2 { inset: -28px; }
+}
+
 @include sm {
   section {
     padding-top: calc(var(--nav-h) + 48px);
@@ -344,5 +357,6 @@ section {
   }
   .scroll-hint  { display: none; }
   .hero-img-wrap { display: none; }
+  .name { font-size: clamp(48px, 14vw, 80px); }
 }
 </style>

@@ -69,30 +69,6 @@ const iconMap = {
   margin-top: 52px;
 }
 
-/* ── pulsing glow keyframes ── */
-@keyframes brand-glow {
-  0%, 100% {
-    box-shadow:
-      inset 0 1px 0 color-mix(in srgb, var(--brand) 18%, transparent),
-      0 4px 20px rgba(0, 0, 0, 0.38),
-      0 0 18px color-mix(in srgb, var(--brand) 14%, transparent);
-    border-color: color-mix(in srgb, var(--brand) 30%, transparent);
-  }
-  50% {
-    box-shadow:
-      inset 0 1px 0 color-mix(in srgb, var(--brand) 28%, transparent),
-      0 4px 24px rgba(0, 0, 0, 0.42),
-      0 0 55px color-mix(in srgb, var(--brand) 44%, transparent),
-      0 0 95px color-mix(in srgb, var(--brand) 18%, transparent);
-    border-color: color-mix(in srgb, var(--brand) 68%, transparent);
-  }
-}
-
-@keyframes glow-throb {
-  0%, 100% { opacity: 0.07; transform: translateY(-50%) scale(0.85); }
-  50%       { opacity: 0.24; transform: translateY(-50%) scale(1.12); }
-}
-
 .card {
   position: relative;
   overflow: hidden;
@@ -112,17 +88,15 @@ const iconMap = {
 
   border: 1px solid color-mix(in srgb, var(--brand) 30%, transparent);
 
-  animation: brand-glow 2.8s ease-in-out infinite;
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--brand) 18%, transparent),
+    0 4px 20px rgba(0, 0, 0, 0.38),
+    0 0 28px color-mix(in srgb, var(--brand) 18%, transparent);
 
   transition:
     transform 0.32s cubic-bezier(0.34, 1.46, 0.64, 1),
     border-color 0.28s ease,
     box-shadow 0.28s ease;
-
-  &:nth-child(2) {
-    animation-delay: -1.4s;
-    .card-glow { animation-delay: -1.4s; }
-  }
 
   &:hover {
     transform: translateY(-7px);
@@ -153,7 +127,7 @@ const iconMap = {
   }
 }
 
-/* inner glow blob (clipped by overflow:hidden — атмосфера внутри) */
+/* inner glow blob (clipped by overflow:hidden) */
 .card-glow {
   position: absolute;
   width: 120px;
@@ -165,7 +139,6 @@ const iconMap = {
   background: var(--brand);
   filter: blur(40px);
   opacity: 0.07;
-  animation: glow-throb 2.8s ease-in-out infinite;
   pointer-events: none;
   z-index: 0;
 }
@@ -283,11 +256,12 @@ const iconMap = {
   transition: opacity 0.26s, transform 0.26s, color 0.26s;
 }
 
-@include sm {
+@include md {
   .cards { grid-template-columns: 1fr; }
+}
 
+@include sm {
   .card { padding: 22px 20px; gap: 16px; }
-
   .c-icon { width: 56px; height: 56px; border-radius: 15px; }
 }
 </style>
