@@ -1,0 +1,111 @@
+export default {
+  nav: {
+    about:      'About',
+    services:   'Services',
+    advantages: 'Why me',
+    contact:    'Contact',
+  },
+  hero: {
+    badge:   'Open to new projects',
+    tagline: 'Building websites &\nDiscord bots with JavaScript',
+    cta:     'Get in touch',
+    work:    'View my work',
+    scroll:  'scroll down',
+  },
+  about: {
+    label:      '// about',
+    title:      'About me',
+    p1: 'I develop websites and Discord bots in JavaScript: from MVP to production-ready products. Clean, maintainable code, deadlines respected.',
+    p2: 'Specialized in Discord bots: moderation, economy, custom commands, API integrations. Also building responsive sites: landing pages to full SPAs.',
+    p3: 'I work one-on-one with every client: understand the problem, offer the right solution: not a template answer.',
+    stackLabel: '// stack',
+  },
+  services: {
+    label: '// services',
+    title: 'What I build',
+    desc:  'Full cycle: idea to launch. Solo clients and small teams welcome.',
+    items: [
+      {
+        icon:     'globe',
+        title:    'Web Development',
+        desc:     'Modern websites from scratch: landing pages to full single-page apps.',
+        features: ['Landing pages & business cards', 'Single Page Applications', 'Responsive layouts', 'Performance optimization'],
+      },
+      {
+        icon:     'bot',
+        title:    'Discord Bots',
+        desc:     'Bots for any purpose: moderation, economy, entertainment, integrations.',
+        features: ['Moderation systems', 'Economy & levels', 'Custom commands', 'Webhook integrations'],
+      },
+      {
+        icon:     'wrench',
+        title:    'Automation & Scraping',
+        desc:     'Scripts that do the boring work: data collection, task automation, API piping.',
+        features: ['Web scraping', 'Data parsing & export', 'Task scheduling', 'API & webhook automation'],
+      },
+    ],
+  },
+  portfolio: {
+    label:   '// work',
+    title:   'My projects',
+    filters: { all: 'All', web: 'Web', bot: 'Bots', other: 'Other' },
+    private: 'Private',
+    github:  'GitHub',
+    live:    'Live',
+    soon:    'Links soon',
+    empty:   'No projects in this category yet.',
+  },
+  advantages: {
+    label: '// why me',
+    title: 'Why choose me',
+    items: [
+      { num: '01', title: 'Fast delivery',        desc: 'MVP in 3 days, full project within agreed timelines. I stick to deadlines.' },
+      { num: '02', title: 'Clean code',           desc: 'Readable, maintainable code. No hacks: just structured, honest solutions.' },
+      { num: '03', title: 'Individual approach',  desc: 'I dig into every task and tailor the solution to your actual needs.' },
+    ],
+  },
+  reviews: {
+    label: '// reviews',
+    title: 'Reviews',
+    desc:  'What clients say after working together.',
+    items: [
+      {
+        text: 'Needed a moderation bot for our gaming community: 3 000+ members, active chats, constant rule-breakers. Got mute system, auto-bans, warning logs, a custom report command. Everything actually works. Delivered in 3 days, explained the setup on handoff. Came back a month later for extra features: same quality.',
+        name: 'Alex R.',
+        meta: 'Discord · Moderation Bot',
+      },
+      {
+        text: 'Ordered a landing page for my tutoring service. Clean design, perfect on mobile, loads in under a second. I was bracing for two weeks of back and forth: done in four days. Asked for a small fix after delivery, it was live the same evening. Exactly the kind of person you want handling your site.',
+        name: 'Maria K.',
+        meta: 'Web · Landing Page',
+      },
+      {
+        text: 'We needed a full economy system for our server: currency, levels, daily rewards, a shop with custom items. The result matched every spec. Code came clean and commented so our own admin could work with it later. Communication was quick the whole way through. Will use again.',
+        name: 'Dmitri V.',
+        meta: 'Discord · Economy Bot',
+      },
+      {
+        text: 'Had a portfolio site built. My brief was short: fast, minimal, no bloat. Got Vue, clean SCSS, Lighthouse score in the green across the board. Did not have to over-explain anything: picked up on what I wanted from the first message. Straightforward to work with, solid output.',
+        name: 'James T.',
+        meta: 'Web · Portfolio SPA',
+      },
+    ],
+  },
+  contacts: {
+    label: '// contacts',
+    title: "Let's talk",
+    desc:  'I respond within a few hours. Let\'s discuss your project.',
+    form: {
+      title:           'Quick message',
+      subtitle:        'Describe your task: I\'ll get back to you ASAP.',
+      name:            'Your name',
+      namePlaceholder: 'John',
+      handle:          'Discord / Telegram',
+      task:            'Describe the task',
+      taskPlaceholder: 'What needs to be done?',
+      submit:          'Send →',
+      success:         '✓ Message sent! I\'ll be in touch shortly.',
+    },
+  },
+  footer: { role: 'JavaScript Developer' },
+}
