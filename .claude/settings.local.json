@@ -9,7 +9,10 @@
       "Bash(npm run *)",
       "PowerShell(New-Item *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(Copy-Item \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\src\\\\assets\\\\Star.png\" \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\public\\\\favicon.png\" -Force)",
+      "Bash(Copy-Item \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\src\\\\assets\\\\hero.jpg\" \"C:\\\\Users\\\\Mi\\\\Desktop\\\\myportfolio\\\\public\\\\og.jpg\" -Force)",
+      "Bash(Write-Output \"done\")"
     ]
   }
 }
