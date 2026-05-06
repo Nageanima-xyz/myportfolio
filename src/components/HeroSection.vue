@@ -173,6 +173,7 @@ section {
 }
 
 .content {
+  container-type: inline-size;
   min-width: 0;
   max-width: 820px;
 }
@@ -183,6 +184,7 @@ section {
   width: 100%;
   aspect-ratio: 1 / 1;
   opacity: 0; // anime handles reveal
+  z-index:-1;
 }
 
 .img-glow {
@@ -278,7 +280,7 @@ section {
 
 .name {
   font-family: var(--font-display);
-  font-size: clamp(64px, 12vw, 136px);
+  font-size: clamp(48px, 13cqw, 136px);
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 0.9;
@@ -286,7 +288,7 @@ section {
 }
 
 .tagline {
-  font-size: clamp(18px, 2.4vw, 24px);
+  font-size: clamp(16px, 2.8cqw, 24px);
   color: var(--text-soft);
   font-weight: 300;
   line-height: 1.5;
