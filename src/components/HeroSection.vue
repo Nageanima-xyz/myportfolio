@@ -182,8 +182,8 @@ section {
 .hero-img-wrap {
   flex-shrink: 0;
   position: relative;
-  width: clamp(240px, 32vw, 560px);
-  height: clamp(240px, 32vw, 560px);
+  width: clamp(280px, 42vw, 720px);
+  height: clamp(280px, 42vw, 720px);
   opacity: 0; // anime handles reveal
 }
 
