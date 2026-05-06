@@ -166,9 +166,9 @@ section {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(240px, 32%, 480px);
+  grid-template-columns: minmax(0, 1fr) clamp(260px, 35vw, 680px);
   align-items: center;
-  gap: clamp(32px, 4vw, 64px);
+  gap: clamp(32px, 4vw, 80px);
   width: 100%;
 }
 
