@@ -182,8 +182,8 @@ section {
 .hero-img-wrap {
   flex-shrink: 0;
   position: relative;
-  width: clamp(280px, 42vw, 720px);
-  height: clamp(280px, 42vw, 720px);
+  width: clamp(280px, 38vw, 600px);
+  height: clamp(280px, 38vw, 600px);
   opacity: 0; // anime handles reveal
 }
 
@@ -231,7 +231,7 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 300px;
+  border-radius: 50%;
   display: block;
   box-shadow: var(--shadow-hover);
   animation: imgMorph 12s ease-in-out infinite;
@@ -242,11 +242,11 @@ section {
 @keyframes spinCCW { to { transform: rotate(-360deg); } }
 
 @keyframes imgMorph {
-  0%, 100% { border-radius: 300px 300px 300px 300px; }
-  20%       { border-radius: 260px 340px 300px 320px; }
-  40%       { border-radius: 340px 260px 320px 280px; }
-  60%       { border-radius: 280px 320px 260px 340px; }
-  80%       { border-radius: 320px 280px 340px 260px; }
+  0%, 100% { border-radius: 50% 50% 50% 50%; }
+  20%       { border-radius: 46% 54% 50% 52%; }
+  40%       { border-radius: 54% 46% 52% 48%; }
+  60%       { border-radius: 48% 52% 46% 54%; }
+  80%       { border-radius: 52% 48% 54% 46%; }
 }
 
 /* ── Text elements ───────────────────────────────── */
