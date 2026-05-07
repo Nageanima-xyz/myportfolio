@@ -53,14 +53,8 @@ import heroImg from '@/assets/hero.png'
 const { t } = useI18n()
 useReveal()
 
-const wrapEl  = ref(null)
-const imgEl   = ref(null)
-const glowEl  = ref(null)
-const ring1El = ref(null)
-const ring2El = ref(null)
-const dot1El  = ref(null)
-const dot2El  = ref(null)
-const dot3El  = ref(null)
+const wrapEl = ref(null), imgEl = ref(null), glowEl = ref(null), ring1El = ref(null),
+      ring2El = ref(null), dot1El = ref(null), dot2El = ref(null), dot3El = ref(null)
 
 onMounted(() => {
   // ── Entry timeline ──────────────────────────────────────────
@@ -70,8 +64,6 @@ onMounted(() => {
     .add(ring1El.value, { opacity: [0, 1], scale: [0.4, 1], duration: 700, ease: 'outBack(1.5)' }, 650)
     .add(ring2El.value, { opacity: [0, 1], scale: [0.4, 1], duration: 700, ease: 'outBack(1.3)' }, 800)
     .add([dot1El.value, dot2El.value, dot3El.value], { opacity: [0, 1], scale: [0, 1], duration: 500, ease: 'outBack(2)' }, 1000)
-
-  // ── Continuous loops (start after entry settles) ────────────
   setTimeout(() => {
     // Levitation
     animate(wrapEl.value, {
@@ -100,7 +92,7 @@ onMounted(() => {
       loop: true,
       alternate: true,
       ease: 'inOutSine',
-      delay: (_, i) => i * 400,
+      delay: (_, i) => i * 400, 
     })
   }, 1400)
 })
@@ -161,7 +153,6 @@ section {
   50%       { transform: scale(1.18); }
 }
 
-/* ── Layout ─────────────────────────────────────── */
 .hero-row {
   position: relative;
   z-index: 1;
@@ -178,12 +169,11 @@ section {
   max-width: 820px;
 }
 
-/* ── Image block ─────────────────────────────────── */
 .hero-img-wrap {
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
-  opacity: 0; // anime handles reveal
+  opacity: 0; 
   z-index:-1;
 }
 
@@ -248,8 +238,6 @@ section {
   60%       { border-radius: 48% 52% 46% 54%; }
   80%       { border-radius: 52% 48% 54% 46%; }
 }
-
-/* ── Text elements ───────────────────────────────── */
 .badge {
   display: inline-flex;
   align-items: center;
@@ -302,8 +290,6 @@ section {
   gap: 14px;
   flex-wrap: wrap;
 }
-
-/* ── Scroll hint ─────────────────────────────────── */
 .scroll-hint {
   position: absolute;
   bottom: 40px; left: var(--px);

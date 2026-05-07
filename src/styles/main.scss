@@ -1,8 +1,3 @@
-/*
-  PALETTE — dark only
-  #120800  #1e0e00  #ffe8cc  #fb8500  #ffb703  #a06030
-*/
-
 :root {
   --bg:              #120800;
   --bg-2:            #1e0e00;
@@ -47,9 +42,6 @@
   --radius-sm:       10px;
 }
 
-/* ============================================================
-   RESET
-============================================================ */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
@@ -77,17 +69,12 @@ body::before {
   z-index: 0;
 }
 
-/* Scrollbar */
 ::-webkit-scrollbar       { width: 5px; }
 ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
 ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
 
-/* Selection */
 ::selection { background: var(--selection-bg); color: var(--text); }
 
-/* ============================================================
-   SHARED UTILITIES
-============================================================ */
 .gradient-text {
   background: var(--gradient-shimmer);
   background-size: 200% auto;
@@ -121,7 +108,7 @@ body::before {
   color: var(--text);
 }
 
-/* Sections */
+
 section {
   position: relative;
   z-index: 1;
@@ -137,7 +124,6 @@ section {
   &.vis { opacity: 1; transform: translateY(0); }
 }
 
-/* Buttons */
 .btn-gradient {
   display: inline-flex;
   align-items: center;

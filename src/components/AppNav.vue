@@ -16,9 +16,8 @@
         class="hamburger"
         :class="{ open: menuOpen }"
         @click="menuOpen = !menuOpen"
-        aria-label="Menu"
-      >
-        <span /><span /><span />
+        aria-label="Menu">
+        <span/><span/><span/>
       </button>
     </div>
   </nav>
@@ -34,8 +33,8 @@ const isScrolled = ref(false)
 const menuOpen = ref(false)
 
 const navItems = [
-  { id: 'about',      key: 'nav.about' },
-  { id: 'services',   key: 'nav.services' },
+  { id: 'about', key: 'nav.about' },
+  { id: 'services', key: 'nav.services' },
   { id: 'advantages', key: 'nav.advantages' },
 ]
 

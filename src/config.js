@@ -44,7 +44,7 @@ export const CONTACTS = [
     color: '#5865F2',
     label: 'Discord',
     value: 'nageanima',
-    href:  null,
+    href:  'https://discord.gg/sCR5fdDA98',
   },
   {
     icon:  'send',

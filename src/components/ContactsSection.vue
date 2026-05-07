@@ -217,7 +217,6 @@ const iconMap = {
   }
 }
 
-/* text content */
 .c-body {
   flex: 1;
   min-width: 0;
@@ -245,7 +244,6 @@ const iconMap = {
   }
 }
 
-/* arrow */
 .c-arrow {
   flex-shrink: 0;
   display: flex;
